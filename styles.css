@@ -58,7 +58,7 @@ section{padding:88px 0}
 /* about */
 .about{background:var(--river);color:#fff}
 .about .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.photo{flex:0 1 320px;height:360px;border-radius:12px;background:#24585B;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#D7ECEC;font-size:15px}
+.photo{flex:0 1 340px;width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:#24585B;box-shadow:0 18px 40px rgba(0,0,0,.22)}
 .about .copy{flex:1 1 440px;display:flex;flex-direction:column;gap:16px;font-size:18px}
 .about h2{font-size:40px}
 /* cta */
