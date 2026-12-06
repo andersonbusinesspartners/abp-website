@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "https://andersonbusinesspartners.net/*"
+  to = "https://andersonbusinesspartners.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.andersonbusinesspartners.net/*"
+  to = "https://andersonbusinesspartners.com/:splat"
+  status = 301
+  force = true
